@@ -5,4 +5,4 @@
 - [Chính sách quyền riêng tư (Tiếng Việt)](privacy-vi)
 - [Privacy Policy (English)](privacy-en)
 
-Nhà phát triển: VHS. Hỗ trợ: [GitHub Issues](https://github.com/hatvott/picgon-site/issues)
+Nhà phát triển: VHS. Hỗ trợ: [hatvott@gmail.com](mailto:hatvott@gmail.com)

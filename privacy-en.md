@@ -67,4 +67,4 @@ If the app changes how it handles data (for example, adding a feature that sends
 
 ### 11. Contact
 
-VHS (developer). Send questions at: https://github.com/hatvott/picgon-site/issues
+VHS (developer). Send questions to: hatvott@gmail.com

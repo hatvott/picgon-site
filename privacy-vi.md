@@ -67,4 +67,4 @@ Nếu ứng dụng thay đổi cách xử lý dữ liệu (ví dụ thêm tính 
 
 ### 11. Liên hệ
 
-VHS (nhà phát triển). Gửi câu hỏi tại: https://github.com/hatvott/picgon-site/issues
+VHS (nhà phát triển). Gửi câu hỏi tới: hatvott@gmail.com
