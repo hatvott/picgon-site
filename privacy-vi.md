@@ -1,6 +1,8 @@
 ---
-title: Picgon - Chính sách quyền riêng tư
+layout: default
+title: Chính sách quyền riêng tư Picgon
 ---
+
 ## Chính sách quyền riêng tư Picgon
 
 Phiên bản 2.0. Cập nhật lần cuối: 12/12/2026.
@@ -65,4 +67,4 @@ Nếu ứng dụng thay đổi cách xử lý dữ liệu (ví dụ thêm tính 
 
 ### 11. Liên hệ
 
-VHS. Hỗ trợ: mở một yêu cầu tại https://github.com/hatvott/picgon-site/issues
+VHS (nhà phát triển). Gửi câu hỏi tại: https://github.com/hatvott/picgon-site/issues

@@ -1,6 +1,8 @@
 ---
-title: Picgon - Privacy Policy
+layout: default
+title: Picgon Privacy Policy
 ---
+
 ## Picgon Privacy Policy
 
 Version 2.0. Last updated: 12/12/2026 (dd/mm/yyyy).
@@ -65,4 +67,4 @@ If the app changes how it handles data (for example, adding a feature that sends
 
 ### 11. Contact
 
-VHS. Support: open an issue at https://github.com/hatvott/picgon-site/issues
+VHS (developer). Send questions at: https://github.com/hatvott/picgon-site/issues
